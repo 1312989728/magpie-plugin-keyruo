@@ -1,0 +1,50 @@
+{
+  "name": "magpie-plugin-keyruo",
+  "version": "0.2.0",
+  "description": "KEY RUO（api.keyruo.com）供应商插件：账号登录自动建 Key，走 /v1/responses，无需签到",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "files": [
+    "src/index.mjs",
+    "src/client.mjs",
+    "src/models.mjs",
+    "src/icon.png",
+    "scripts/smoke.mjs",
+    "README.md"
+  ],
+  "license": "MIT",
+  "author": "小学徒",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1312989728/magpie-plugin-keyruo.git"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "openai-responses",
+    "keyruo",
+    "sub2api"
+  ],
+  "magpie": {
+    "icon": "src/icon.png",
+    "name": "KEY RUO",
+    "summary": {
+      "zh": "KEY RUO（api.keyruo.com）API 中转：账号密码登录自动获取 Key，走 Responses API，无需签到。",
+      "en": "KEY RUO (api.keyruo.com) gateway: email/password sign-in with automatic API key, Responses API, no daily check-in."
+    },
+    "maxConcurrency": 4,
+    "options": {
+      "historyPacking": true,
+      "probeToolSupport": false,
+      "userAgent": "",
+      "createKeysOnLogin": true
+    }
+  }
+}
